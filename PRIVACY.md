@@ -13,14 +13,15 @@ This policy covers the Ponder extension for Visual Studio Code. Ponder is made b
 ## What Ponder sends to your AI provider
 
 **Automatically, in the background.** While Ponder is on and a model is set up, it may send a request when you pause after changing code. It contains:
-- the file you are working on (whole up to 300 lines, otherwise about 150 lines around your change), and what you changed;
+- the file you are working on: all of it up to 300 lines, otherwise about 150 lines around your change;
+- what you changed since Ponder's last question, up to 400 lines, **including lines you deleted**. This can be from other parts of the file;
 - the file's path inside your project, and its language;
 - Ponder's earlier questions in this session;
 - the level you chose, the level your answers show, topics you find easy or hard, and your learning goal if you set one.
 
 **When you do something:**
-- **Asking for a question, or accepting one:** the same as above. When you ask about a whole file, up to 1,000 lines of it are sent.
-- **Sending an answer:** your answer, the question, the conversation about it, and the code around it.
+- **Asking for a question, or accepting one:** the same as above. If you ask about a whole file, all of it is sent up to 1,000 lines, otherwise about 150 lines. If you select lines in a file over 300 lines, about 150 lines around them are sent.
+- **Sending an answer:** your answer, the question, the conversation about it, and the lines it is about with 20 lines above and below.
 - **"Summarize in words" on the progress page:** your totals, levels and patterns. No code.
 - **Pressing Start for GitHub Copilot:** a short, fixed test message. No code.
 
@@ -33,9 +34,10 @@ Ponder tells the provider which model to use. If you use an API key, it is sent 
 - `.env*` files and anything in a folder called `secrets`;
 - files that Git ignores, when Git is installed and turned on in VS Code;
 - files you exclude with the setting `ponder.excludeGlobs`;
+- files longer than 10,000 lines;
 - anything while Ponder is off.
 
-Ponder doesn't search your code for passwords or keys. If they are written in another file, they can be sent.
+Ponder doesn't search your code for passwords or keys. If they are written in another file, they can be sent, even if you deleted them a moment ago.
 
 ## Who receives it, and what they do with it
 
