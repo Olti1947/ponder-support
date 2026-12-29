@@ -71,6 +71,10 @@ For data your AI provider holds, contact that provider.
 
 Ponder can suggest links to documentation, or a DuckDuckGo search, for a topic. They open in your browser only when you click them. A link contains the topic and the programming language, not your code.
 
+## The website
+
+[ponderdev.app](https://ponderdev.app) uses no cookies, tracking or usage statistics. The example question works in your browser, and your choice isn't sent anywhere. GitHub hosts the page and sees your IP address when you visit; its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) applies.
+
 ## If you contact me
 
 If you send an email or open an issue on GitHub, I receive what you write and your address or username. I use it only to answer you and improve Ponder, and I delete emails when they are no longer needed. You can ask me to delete them earlier. GitHub issues are public.
