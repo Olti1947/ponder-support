@@ -1,0 +1,31 @@
+name: Wrong or unsuitable question
+description: A question, hint or assessment was wrong, unfair or offensive.
+title: "Question: "
+labels: ["ai output"]
+body:
+  - type: markdown
+    attributes:
+      value: "**This issue is public.** Please leave out private code, passwords and API keys. For anything private, write to ponderdev.app@gmail.com."
+  - type: textarea
+    id: said
+    attributes:
+      label: What did Ponder say?
+      description: The question, hint or feedback.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What was wrong with it?
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: The code it was about
+      description: Optional. Only code you can share publicly.
+  - type: input
+    id: model
+    attributes:
+      label: AI model
+      description: "Optional. For example: GitHub Copilot, default model."

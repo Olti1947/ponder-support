@@ -1,0 +1,11 @@
+name: Idea
+description: Something that would make Ponder better.
+title: "Idea: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and when would it help you?
+    validations:
+      required: true

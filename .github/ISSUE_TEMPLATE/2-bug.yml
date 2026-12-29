@@ -1,0 +1,28 @@
+name: Something doesn't work
+description: Ponder crashed, stayed silent or did something unexpected.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "**This issue is public.** Please leave out private code, passwords and API keys. For anything private, write to ponderdev.app@gmail.com."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen again?
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: "Ponder, VS Code, and Windows, Mac or Linux."
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: "Optional. Run Ponder: Show log. It includes file names, so read it first."

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Private or security problem
+    url: https://github.com/Olti1947/ponder-support#report-a-problem
+    about: Write to ponderdev.app@gmail.com instead of opening a public issue.
