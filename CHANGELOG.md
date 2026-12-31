@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0
+
+The first full release. Ponder works the same as in 0.1.0.
+
 ## 0.1.0 (pre-release)
 
 The first public version of Ponder.
