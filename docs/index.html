@@ -241,7 +241,7 @@ footer nav { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; font-weight: 70
 
 <script>
 // Paste the Marketplace link here once Ponder is published; both install buttons appear by themselves.
-const INSTALL_URL = '';
+const INSTALL_URL = 'https://marketplace.visualstudio.com/items?itemName=ponderdev.ponder-tutor';
 
 if (INSTALL_URL) for (const place of document.querySelectorAll('[data-install]')) {
   const link = Object.assign(document.createElement('a'), { className: 'install', href: INSTALL_URL, textContent: 'Install for VS Code' });
