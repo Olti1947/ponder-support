@@ -1,0 +1,12 @@
+{
+  "name": "ponderdev-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild main.js --bundle --minify --format=esm --target=es2022 --legal-comments=linked --outfile=../docs/pip/site.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
